@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { io } from 'socket.io-client';
 
-const BACKEND_URL = "http://localhost:5000";
+const BACKEND_URL = "https://cafe-1-5fog.onrender.com";
 let socket;
 try {
   socket = io(BACKEND_URL);
